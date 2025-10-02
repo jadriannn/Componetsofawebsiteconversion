@@ -1,0 +1,76 @@
+.hi1 {
+background: red; 
+width: 100%; 
+text-align: center;
+padding: 5px 0;
+
+}
+
+.hi2 {
+ font-size: 50px;
+
+
+
+
+}
+
+.hi3 {
+background: green;
+ width: 100%; 
+ text-align: center;
+ padding: 200px 0;
+
+}
+
+
+.hi4{
+ font-size: 50px;
+
+}
+
+.hi5{
+background: blue;
+ width: 50%;
+  float: right;
+   text-align: center;
+   padding: 200px 0;
+
+
+}
+
+.hi6 {
+font-size: 50px;
+
+
+}
+
+.hi7{
+background: red; 
+width: 50%;
+ text-align: center;
+ padding: 200px 0;
+
+
+
+}
+
+.hi8 {
+
+font-size: 50px;
+
+
+}
+
+.hi9{
+background: orange; 
+width: 100%; 
+text-align: center;
+padding: 100px 0;
+
+}
+
+.hi10{
+font-size: 50px;
+
+
+}
